@@ -1,0 +1,6 @@
+../Core/Src/motor_drive.c:15:13:pwm_set_duty	6
+../Core/Src/motor_drive.c:25:13:dir_set	8
+../Core/Src/motor_drive.c:53:6:Motor_Set	3
+../Core/Src/motor_drive.c:71:6:Car_Stop	1
+../Core/Src/motor_drive.c:79:14:clampf	3
+../Core/Src/motor_drive.c:87:6:Car_Apply_LeftRightDuty	3
